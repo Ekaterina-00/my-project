@@ -39,15 +39,15 @@ public class Programmer {
          isHasTask = false;
      }
 
-     public void teachJava(Programmer anotherProgrammer){
-        if (this.isKnowJava){
-            anotherProgrammer.isKnowJava = true;
-            System.out.println(name + " обучил " + anotherProgrammer.name + " языку Java ");
-        }  else if (this.isKnowJava = false) {
-            System.out.println(name + " не знает Java и не может обучить " + anotherProgrammer.name);
+     public void teachJava(Programmer anotherProgrammer) {
+         if (anotherProgrammer.isKnowJava) {
+             System.out.println(anotherProgrammer.name + " уже знает Java");
+         } else if (this.isKnowJava) {
+             anotherProgrammer.isKnowJava = true;
+             System.out.println(name + " обучил " + anotherProgrammer.name + " языку Java ");
          } else {
-            System.out.println(anotherProgrammer.name + " уже знает Java");
-        }
+             System.out.println(name + " не знает Java и не может обучить " + anotherProgrammer.name);
+         }
      }
 
     @Override
